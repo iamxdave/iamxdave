@@ -35,15 +35,7 @@
 <br/>
 <br/>
 
-## ✨ Quick Facts
-
-- 🔭 I’m currently working on my ... _startups🤯._
-- 🌱 I’m currently learning _.NET and JS libraries and frameworks 💪_.
-- 💼 I'm currently _employed 👨‍💼_.
-- 🎿 Hobbies other than coding : _Watching cool movies 🎬, listening to music 🎵 and playing games (board games included 😎🎲)._
-- 📮 How to reach me: _dawidwrobelx@gmail.com 🤙_
-
-Also you may call me Dave 🔥.
+📮 How to reach me: _dawidwrobelx@gmail.com 🤙_
 
 <br/>
 
@@ -83,7 +75,7 @@ _Maybe something to make you feel better..._
 
 _Or maybe something else you may do?_
 
-- 💬 Feel free to ask! _I am ready to answer anything, of course after googling it 😜._
+- 💬 Feel free to ask.
 - 🤝 Do you want to collaborate? _Sure! 👍_
 - ❤️ Offer work? _Send them here:_ [![Gmail Badge](https://img.shields.io/badge/dawidwrobelx@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:dawidwrobelx@gmail.com)](mailto:dawidwrobelx@gmail.com)
 
